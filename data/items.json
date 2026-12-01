@@ -1,0 +1,88 @@
+{
+  "settings": {
+    "title": "Move Out Sale",
+    "intro": "Moving out and selling my furniture. Everything is in good shape and priced to go.",
+    "deadline": "",
+    "currency": "$"
+  },
+  "items": [
+    {
+      "id": "sofa",
+      "name": "Oatmeal Fabric Loveseat",
+      "price": null,
+      "condition": "",
+      "dims": "",
+      "desc": "Light oatmeal fabric loveseat with loose cushions and wooden legs.",
+      "status": "available",
+      "photos": [
+        "images/sofa_1.jpg",
+        "images/sofa_2.jpg"
+      ]
+    },
+    {
+      "id": "piano",
+      "name": "White Digital Piano with Bench",
+      "price": null,
+      "condition": "",
+      "dims": "",
+      "desc": "Zarons 88-key digital piano in white, with a sliding key cover, music rest, three pedals and a tufted bench.",
+      "status": "available",
+      "photos": [
+        "images/piano_1.jpg",
+        "images/piano_2.jpg",
+        "images/piano_3.jpg"
+      ]
+    },
+    {
+      "id": "bed_frame",
+      "name": "Queen Upholstered Bed Frame",
+      "price": null,
+      "condition": "",
+      "dims": "",
+      "desc": "Light grey upholstered frame with a matching headboard. Queen size.",
+      "status": "available",
+      "photos": [
+        "images/bed_frame.jpg"
+      ]
+    },
+    {
+      "id": "rug",
+      "name": "White & Black Shag Rug",
+      "price": null,
+      "condition": "",
+      "dims": "About 67 × 91 in",
+      "desc": "Soft, thick shag rug in white with black flecks.",
+      "status": "available",
+      "photos": [
+        "images/rug_1.jpg",
+        "images/rug_2.jpg",
+        "images/rug_3.jpg",
+        "images/rug_4.jpg"
+      ]
+    },
+    {
+      "id": "cube_shelf",
+      "name": "White 4×4 Cube Shelf",
+      "price": null,
+      "condition": "",
+      "dims": "",
+      "desc": "16-cube white storage shelf. Works as a bookcase or room divider.",
+      "status": "available",
+      "photos": [
+        "images/cube_shelf.jpg"
+      ]
+    },
+    {
+      "id": "shoe_rack",
+      "name": "Vertical Shoe Rack",
+      "price": null,
+      "condition": "",
+      "dims": "",
+      "desc": "Tall, narrow white shoe rack that fits in a corner.",
+      "status": "available",
+      "photos": [
+        "images/shoe_rack.jpg"
+      ]
+    }
+  ]
+}
