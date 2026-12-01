@@ -9,7 +9,7 @@
     {
       "id": "sofa",
       "name": "Oatmeal Fabric Loveseat",
-      "price": 20,
+      "price": 40,
       "condition": "",
       "dims": "",
       "desc": "Light oatmeal fabric loveseat with loose cushions and wooden legs.",
@@ -22,7 +22,7 @@
     {
       "id": "piano",
       "name": "White Digital Piano with Bench",
-      "price": 50,
+      "price": 60,
       "condition": "",
       "dims": "",
       "desc": "Zarons 88-key digital piano in white, with a sliding key cover, music rest, three pedals and a tufted bench.",
@@ -63,7 +63,7 @@
     {
       "id": "cube_shelf",
       "name": "White 4×4 Cube Shelf",
-      "price": 8,
+      "price": 10,
       "condition": "",
       "dims": "",
       "desc": "16-cube white storage shelf. Works as a bookcase or room divider.",
