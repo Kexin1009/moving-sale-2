@@ -7,8 +7,32 @@
   },
   "items": [
     {
+      "id": "imx5ifm6ot7cc",
+      "name": "熨斗(和熨衣板一起买一共$10)",
+      "price": 5,
+      "condition": "New",
+      "dims": "",
+      "desc": "",
+      "status": "available",
+      "photos": [
+        "images/imx5ifm6ot7cc-bhcbkr.jpg"
+      ]
+    },
+    {
+      "id": "imx5ienl4kent",
+      "name": "熨衣板(和熨斗一起买一共$10)",
+      "price": 8,
+      "condition": "New",
+      "dims": "",
+      "desc": "",
+      "status": "available",
+      "photos": [
+        "images/imx5ienl4kent-59gzj5.jpg"
+      ]
+    },
+    {
       "id": "sofa",
-      "name": "Oatmeal Fabric Loveseat",
+      "name": "沙发",
       "price": 50,
       "condition": "",
       "dims": "",
@@ -21,7 +45,7 @@
     },
     {
       "id": "piano",
-      "name": "White Digital Piano with Bench",
+      "name": "电钢琴(带谱架+琴凳)",
       "price": 80,
       "condition": "",
       "dims": "",
@@ -35,7 +59,7 @@
     },
     {
       "id": "bed_frame",
-      "name": "Queen Upholstered Bed Frame",
+      "name": "Queen size床架",
       "price": 30,
       "condition": "",
       "dims": "",
@@ -47,7 +71,7 @@
     },
     {
       "id": "rug",
-      "name": "White & Black Shag Rug",
+      "name": "地毯",
       "price": 20,
       "condition": "",
       "dims": "About 67 × 91 in",
@@ -74,8 +98,8 @@
     },
     {
       "id": "shoe_rack",
-      "name": "Vertical Shoe Rack",
-      "price": 8,
+      "name": "鞋架",
+      "price": 5,
       "condition": "",
       "dims": "",
       "desc": "Tall, narrow white shoe rack that fits in a corner.",
