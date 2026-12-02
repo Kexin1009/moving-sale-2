@@ -60,7 +60,7 @@
     {
       "id": "bed_frame",
       "name": "Queen Upholstered Bed Frame",
-      "price": 20,
+      "price": 30,
       "condition": "",
       "dims": "",
       "desc": "Light grey upholstered frame with a matching headboard. Queen size.",
@@ -72,7 +72,7 @@
     {
       "id": "rug",
       "name": "White & Black Shag Rug",
-      "price": 10,
+      "price": 20,
       "condition": "",
       "dims": "About 67 × 91 in",
       "desc": "Soft, thick shag rug in white with black flecks.",
