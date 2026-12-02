@@ -32,7 +32,7 @@
     },
     {
       "id": "sofa",
-      "name": "Oatmeal Fabric Loveseat",
+      "name": "沙发",
       "price": 50,
       "condition": "",
       "dims": "",
@@ -59,7 +59,7 @@
     },
     {
       "id": "bed_frame",
-      "name": "Queen Upholstered Bed Frame",
+      "name": "Queen size床架",
       "price": 30,
       "condition": "",
       "dims": "",
@@ -71,7 +71,7 @@
     },
     {
       "id": "rug",
-      "name": "White & Black Shag Rug",
+      "name": "地毯",
       "price": 20,
       "condition": "",
       "dims": "About 67 × 91 in",
