@@ -46,7 +46,7 @@
     {
       "id": "piano",
       "name": "White Digital Piano with Bench",
-      "price": 60,
+      "price": 80,
       "condition": "",
       "dims": "",
       "desc": "Zarons 88-key digital piano in white, with a sliding key cover, music rest, three pedals and a tufted bench.",
@@ -87,7 +87,7 @@
     {
       "id": "cube_shelf",
       "name": "White 4×4 Cube Shelf",
-      "price": 10,
+      "price": 20,
       "condition": "",
       "dims": "",
       "desc": "16-cube white storage shelf. Works as a bookcase or room divider.",
@@ -99,7 +99,7 @@
     {
       "id": "shoe_rack",
       "name": "Vertical Shoe Rack",
-      "price": 8,
+      "price": 5,
       "condition": "",
       "dims": "",
       "desc": "Tall, narrow white shoe rack that fits in a corner.",
